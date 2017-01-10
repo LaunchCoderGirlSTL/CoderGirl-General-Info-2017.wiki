@@ -1,0 +1,1 @@
+Info about mentors with slack names, personal websites, and a headshot
