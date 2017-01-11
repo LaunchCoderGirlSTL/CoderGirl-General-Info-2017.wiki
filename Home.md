@@ -9,7 +9,7 @@ CoderGirl will meet every Wednesday starting January 18, 2017 at 6 p.m. Class me
 ##CoderGirl Learning Tracks##
 Although you have been selected to participate in a specific learning track, we want to make the information available to you in case you were curious about what your fellow CoderGirls were doing. Here's a brief introduction to the CoderGirl Learning Tracks and links to the resource pages for them.
 
-###Web Development###
+###[[Web Development]]###
 This course teaches you the basics of web development using HTML, CSS, and JavaScript, how to build responsive websites for mobile through desktop, and prepares you to learn additional web frameworks like Angular, Ember, or React. Web Development is perfect for someone who is interested in how websites work and wants to create professional, clean, and rich experiences for web users.
 
 ###Java###
