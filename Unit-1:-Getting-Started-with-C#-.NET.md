@@ -84,12 +84,14 @@ int x;
 ####Branching with the if Decision Statement and the Conditional Operator
 
 Branching allows us to add logic to our applications. This lesson introduces the ‘if Decision’ statement (in its various forms), along with the conditional operator. We also discuss how to refactor our code to make it more compact and less likely to produce errors, by eliminating duplicate code.
+
 If (userValue == “yes”)
 {
 	Console.WriteLine(“you entered yes”);
 }
 else
 	Console.WriteLine(“you did not enter yes”);
+
 (expression) ? “true” : “false”;
 
 ####Operators, Expressions, and Statements Duration
@@ -99,4 +101,36 @@ In this lesson, we discuss how to create a properly formed C# statement. We disc
 * bitwise OR, bitwise AND
 
 ## **Week 3**: 02/01/2017 – Understanding Your First C# Program
+
+####For Iterations
+
+Iterations allow our applications to loop through a block of code until a condition is satisfied. We cover several different types of iteration statements throughout this series, how to utilize "code snippets" to help remind you of the syntax for this complex statement, and debugging in action.
+
+File/New Project – C#, Console Application
+for (int i = 0; i < 10; i++)
+{
+       Console.WriteLine(i.ToString());
+}
+Console.ReadLine();
+
+* Watch the locals window as we step through – notice red variable values
+* Write code quicker with “code snippets” for<tab><tab>
+* Example: Write an application that prints out the multiplication table for 7s.  (7x1=7, 7x2=14, etc.)
+for (int i = 0; i < 10; i++)
+{
+   Console.WriteLine("7 times " + i + " equals " + i * 7);
+}
+
+####Creating Arrays of Values
+In this lesson, we talk about arrays, which are multi-part variables—a "bucket" containing other "buckets," if you will. We demonstrate how to declare and utilize arrays, and we demonstrate a couple of powerful built-in methods that give arrays added features. 
+int[] numbers = new int[5];
+numbers[0] = 4;
+Console.WriteLine(numbers[0].ToString());
+* Use a for statement to loop through the array
+numbers.Length;
+* Arrays can be declared and initialized in one statement
+int[] numbers = new int[] {2, 4, 8, 16};	
+foreach (int value in numbers)
+Write an application that creates an array of strings that contains the names of the days of the weeks. Use a foreach statement to print them out.
+
 ## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
