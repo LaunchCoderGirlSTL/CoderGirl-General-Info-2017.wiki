@@ -157,35 +157,41 @@ numbers.Length;
 
 ## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
 
-Creating and Calling Simple Overloaded Helper Methods
+####Creating and Calling Simple Overloaded Helper Methods
+
 Now, we begin wading into the topic of methods by creating a helper method to break out code we may need to use in multiple places within our code. We create and call our methods to retrieve a value, create and use input parameters, learn about string formatting, and create overloaded versions of our method.
-A method is a block of code that is given a name so that you can call that name from somewhere else
-Reasons for using methods
-Code reuse (no copy and paste)
-One place for updates
-We have already been using a method Console.WriteLine 
-Specify a return data type (void for none)
+* A method is a block of code that is given a name so that you can call that name from somewhere else
+* Reasons for using methods
+  * Code reuse (no copy and paste)
+  * One place for updates
+* We have already been using a method: ```csharp Console.WriteLine```
+* Specify a return data type (void for none)
+
+```csharp
 static void Main(string[] args)
 {
-	string myValue = myNewMethod();
-	Console.WriteLine(myValue);
+string myValue = myNewMethod();
+Console.WriteLine(myValue);
 
-	myValue = myNewMethod(“Samuel”);
-	Console.WriteLine(myValue);
+myValue = myNewMethod(“Samuel”);
+Console.WriteLine(myValue);
 
-	Console.ReadLine();
+Console.ReadLine();
 }
 private static string myNewMethod()  ←note camel case naming convention
 {
-	// do work here
-	return “the text returned”;
+// do work here
+return “the text returned”;
 }
 private static string myNewMethod(string name)  ←note same name
 {
-	// do work here
-	return String.Format(“the name is {0}”, name);
+// do work here
+return String.Format(“the name is {0}”, name);
 }
-While Iterations and Reading Data from a Text File
+```
+
+####While Iterations and Reading Data from a Text File
+
 Learn a new type of iteration statement (while) and how to utilize the StreamReader class to stream data from a file to the Console window. Additionally, we learn how to add new files to our project, how to set properties of our file using the Properties window, and how to add a using statement as a means of resolving a class name referenced in our code to the namespace in which it is defined. 
 Add new item to the project (text file called “sample.txt”)
 Put some text into the file
