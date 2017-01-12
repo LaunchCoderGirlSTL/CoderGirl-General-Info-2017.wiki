@@ -67,5 +67,34 @@ Visual Studio presents templates you can use to create projects. We will create 
 
 
 ## **Week 2**: 01/25/2017 – Declaring Variables and Assigning Values Duration
+####Declaring Variables and Assigning Values Duration
+Here, we start adding C# syntax to your vocabulary by talking about fundamental building blocks: data types and variables. We also discuss basic topics, such as naming conventions and data type conversions. 
+Algebra 5 + 7 = x
+	x = 7;
+	y = x + 3;
+	Console.WriteLine(y);
+* **Variables** are named buckets where you can place stuff
+int x;
+
+* .NET Framework data types
+* Commenting out code
+
+**Exercise**: Write an application that accept two numbers as input and prints out the result of the two numbers multiplied by each other
+
+Branching with the if Decision Statement and the Conditional Operator
+Branching allows us to add logic to our applications. This lesson introduces the ‘if Decision’ statement (in its various forms), along with the conditional operator. We also discuss how to refactor our code to make it more compact and less likely to produce errors, by eliminating duplicate code.
+If (userValue == “yes”)
+{
+	Console.WriteLine(“you entered yes”);
+}
+else
+	Console.WriteLine(“you did not enter yes”);
+(expression) ? “true” : “false”;
+Operators, Expressions, and Statements Duration
+In this lesson, we discuss how to create a properly formed C# statement. We discuss how statements are made up of expressions and how expressions are made up of operators (think: verbs) and operands (think: nouns). Finally, we talk about compilation errors that occur when the syntax rules of C# are ignored.
+addition, subtraction, multiplication, division
+greater than, less than
+bitwise OR, bitwise AND
+
 ## **Week 3**: 02/01/2017 – Understanding Your First C# Program
 ## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
