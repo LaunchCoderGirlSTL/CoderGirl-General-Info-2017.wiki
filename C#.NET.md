@@ -18,6 +18,8 @@ Check for Understanding:
 * **Week 7**: 03/01/2017 – Operators, Expressions and Statements
 * **Week 8**: 03/08/2017 – For Iterations Statement
 
+Check for Understanding: 
+
 ## Unit 3: Programming Fundamentals II
 * **Week 9**: 03/15/2017 – Understanding Arrays
 * **Week 10**: 03/22/2017 – Defining and Calling Methods
@@ -25,10 +27,14 @@ Check for Understanding:
 * **Week 12**: 04/05/2017 – Working with Strings
 * **Week 13**: 04/12/2017 – Working with Dates and Times
 
+Check for Understanding: 
+
 ## Unit 4: Object-Oriented Programming Fundamentals
 * **Week 14**: 04/19/2017 – Understanding Classes
 * **Week 15**: 04/26/2017 – More about Classes and Methods
 * **Week 16**: 05/03/2017 – Understanding Scope and Accessibility Modifiers
+
+Check for Understanding: 
 
 ## Unit 5: C#/.NET Specifics
 * **Week 17**: 05/10/2017 – Understanding Namespaces and the .NET Class Library
@@ -36,11 +42,15 @@ Check for Understanding:
 * **Week 19**: 05/24/2017 – Working with Collections
 * **Week 20**: 05/31/2017 – Working with LINQ
 
+Check for Understanding: 
+
 ## Unit 6: Advanced Programming with C#
 * **Week 21**: 06/07/2017 – Enumerations and the Switch Statement
 * **Week 22**: 06/14/2017 – Gracefully Handling Exceptions
 * **Week 23**: 06/21/2017 – Understanding Events and Event-Driven Programming
 * **Week 24**: 06/28/2017 – Reading and Writing Data Files
+
+Check for Understanding: 
 
 Meet the Mentors
 
