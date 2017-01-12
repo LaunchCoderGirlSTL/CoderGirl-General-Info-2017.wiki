@@ -129,12 +129,12 @@ File/New Project – C#, Console Application
 * Write code quicker with “code snippets” for<tab><tab>
 
 **Example**: Write an application that prints out the multiplication table for 7s (through 10). 
-
+```csharp
     for (int i = 0; i < 10; i++)
     {
         Console.WriteLine("7 times" + i + "equals" + i * 7);
     }
-
+```
 ####Creating Arrays of Values
 
 In this lesson, we talk about arrays, which are multi-part variables—a "bucket" containing other "buckets," if you will. We demonstrate how to declare and utilize arrays, and we demonstrate a couple of powerful built-in methods that give arrays added features.
@@ -156,3 +156,47 @@ numbers.Length;
 * **Exercise**: Write an application that creates an array of strings that contains the names of the days of the weeks. Use a foreach statement to print them out.
 
 ## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
+
+Creating and Calling Simple Overloaded Helper Methods
+Now, we begin wading into the topic of methods by creating a helper method to break out code we may need to use in multiple places within our code. We create and call our methods to retrieve a value, create and use input parameters, learn about string formatting, and create overloaded versions of our method.
+A method is a block of code that is given a name so that you can call that name from somewhere else
+Reasons for using methods
+Code reuse (no copy and paste)
+One place for updates
+We have already been using a method Console.WriteLine 
+Specify a return data type (void for none)
+static void Main(string[] args)
+{
+	string myValue = myNewMethod();
+	Console.WriteLine(myValue);
+
+	myValue = myNewMethod(“Samuel”);
+	Console.WriteLine(myValue);
+
+	Console.ReadLine();
+}
+private static string myNewMethod()  ←note camel case naming convention
+{
+	// do work here
+	return “the text returned”;
+}
+private static string myNewMethod(string name)  ←note same name
+{
+	// do work here
+	return String.Format(“the name is {0}”, name);
+}
+While Iterations and Reading Data from a Text File
+Learn a new type of iteration statement (while) and how to utilize the StreamReader class to stream data from a file to the Console window. Additionally, we learn how to add new files to our project, how to set properties of our file using the Properties window, and how to add a using statement as a means of resolving a class name referenced in our code to the namespace in which it is defined. 
+Add new item to the project (text file called “sample.txt”)
+Put some text into the file
+StreamReader myReader = new StreamReader(“sample.txt”);
+string line = “”;
+while (line != null)
+{
+	line = myReader.ReadLine();
+	if (line != null)
+		Console.WriteLine(line);
+}
+Resolve the errors
+using System.IO
+Properties windows – Copy to Output Directory
