@@ -66,6 +66,6 @@ Visual Studio presents templates you can use to create projects. We will create 
 * ASP.NET Web Application
 
 
-## **Week 2**: 01/25/2017 – Creating Your First C# Program
+## **Week 2**: 01/25/2017 – Declaring Variables and Assigning Values Duration
 ## **Week 3**: 02/01/2017 – Understanding Your First C# Program
 ## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
