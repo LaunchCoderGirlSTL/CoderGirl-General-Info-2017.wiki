@@ -170,31 +170,33 @@ Now, we begin wading into the topic of methods by creating a helper method to br
 ```csharp
 static void Main(string[] args)
 {
-string myValue = myNewMethod();
-Console.WriteLine(myValue);
+    string myValue = myNewMethod();
+    Console.WriteLine(myValue);
 
-myValue = myNewMethod(“Samuel”);
-Console.WriteLine(myValue);
+    myValue = myNewMethod(“Samuel”);
+    Console.WriteLine(myValue);
 
 Console.ReadLine();
 }
-private static string myNewMethod()  ←note camel case naming convention
+    private static string myNewMethod()  ←note camel case naming convention
 {
-// do work here
-return “the text returned”;
+    // do work here
+    return “the text returned”;
 }
-private static string myNewMethod(string name)  ←note same name
+    private static string myNewMethod(string name)  ←note same name
 {
-// do work here
-return String.Format(“the name is {0}”, name);
+    // do work here
+    return String.Format(“the name is {0}”, name);
 }
 ```
 
 ####While Iterations and Reading Data from a Text File
 
 Learn a new type of iteration statement (while) and how to utilize the StreamReader class to stream data from a file to the Console window. Additionally, we learn how to add new files to our project, how to set properties of our file using the Properties window, and how to add a using statement as a means of resolving a class name referenced in our code to the namespace in which it is defined. 
-Add new item to the project (text file called “sample.txt”)
-Put some text into the file
+* Add new item to the project (text file called “sample.txt”)
+* Put some text into the file
+
+```csharp
 StreamReader myReader = new StreamReader(“sample.txt”);
 string line = “”;
 while (line != null)
@@ -203,6 +205,7 @@ while (line != null)
 	if (line != null)
 		Console.WriteLine(line);
 }
-Resolve the errors
-using System.IO
-Properties windows – Copy to Output Directory
+```
+* Resolve the errors
+    * Using System.IO
+    * Properties windows – Copy to Output Directory
