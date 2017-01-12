@@ -4,4 +4,4 @@ In this course you will be learning about the basics of HTML, CSS, JavaScript, a
 
 Everything you need to know about the Web Development Track can be found at https://launchcodergirlstl.github.io/web_group_cohort/
 
-#YouCodeGirl!
+
