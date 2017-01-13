@@ -101,7 +101,8 @@ public override string FormatMe()
 public virtual string FormatMe()
 ```
 * What if we created a new class that both the Car and Truck classes would inherit? If we create an abstract class, it cannot be used directly to create an object – it can only be used to inherit from.
-```csharp
+
+```
 abstract class Vehicle
 public abstract string FormatMe();
 ```
