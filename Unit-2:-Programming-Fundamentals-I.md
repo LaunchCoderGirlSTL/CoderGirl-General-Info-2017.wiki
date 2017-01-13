@@ -91,11 +91,14 @@ this.Make, this.Model, this.Color, this.Year);
 }
 ```
 * If we copy and paste the car class to a truck class. Now we have a problem, code is in two places.
-```csharp class Truck : Car
+```csharp 
+class Truck : Car
 public int TowingCapacity { get; set; }
 ```
+
 * Car is the base class, Truck is the derived class.
 * Sometimes methods in the base class just won’t work and you need to override the functionality in the base class.
+
 ```csharp
 public override string FormatMe()
 public virtual string FormatMe()
@@ -128,6 +131,7 @@ We will take a look at Nuget and browse through code that’s already been writt
 ##Week 8: 03/08/2017 – For Iterations Statement
 ####Working with Collections
 Collections are a more powerful form of arrays. In this lesson, we demonstrate an "old style" collection (pointing out its limitations), along with several of the newer, strongly typed generic collections (List<T> and Dictionary<T1, T2>) utilizing the generics syntax.
+
 ```csharp
 class Car
 {
@@ -145,13 +149,11 @@ ccar1.Model = “Escort”;
 *  ```System.Collections.ArrayList```
 * ```System.Collections.Specialized.ListDictionary``` has (key, value)
 * ```myDictionary[“Key”]```
-* Can add any kind of object into the collections – that was fixed with “generics”
-```System.Collections.Generic.*```
-
+* Can add any kind of object into the collections – that was fixed with “generics” `System.Collections.Generic.*`
 * So useful that almost every template includes the “using”
-    * ```List<Car> myList = new List<Car>();```
-    * ```Dictionary<string, Car>```
-    * ```myList[“Ford”].Make```
+    * `List<Car> myList = new List<Car>();`
+    * `Dictionary<string, Car>`
+    * `myList[“Ford”].Make`
 
 ####Filtering and Managing Data Collections Using LINQ
 In this lesson, we discuss how Structured Query Language provides a means of working with sets of data. Similarly, the LINQ syntax provides a simple way of working with groups of data in generic collections. We demonstrate projecting data onto existing types and new anonymous types.
