@@ -108,7 +108,7 @@ public abstract string FormatMe();
 ```
 *The opposite of abstract is sealed. Any class marked as sealed CANNOT be inherited.
 
-Week 7: 03/01/2017 – Operators, Expressions and Statements
+##Week 7: 03/01/2017 – Operators, Expressions and Statements
 
 ####Understanding Namespaces and Adding References to Assemblies
 In this lesson, we explain how Namespaces allow us to disambiguate classes that may share the same name. And we explain how the .NET Framework Class Library is so large that including all its classes in every application you write is a waste of system resources.
@@ -125,7 +125,7 @@ Exceptions occur when an application experiences some unexpected problem at run 
 ####But Wait, There’s Free Stuff Too
 We will take a look at Nuget and browse through code that’s already been written for you! Faster to the finish line.
 
-Week 8: 03/08/2017 – For Iterations Statement
+##Week 8: 03/08/2017 – For Iterations Statement
 ####Working with Collections
 Collections are a more powerful form of arrays. In this lesson, we demonstrate an "old style" collection (pointing out its limitations), along with several of the newer, strongly typed generic collections (List<T> and Dictionary<T1, T2>) utilizing the generics syntax.
 ```csharp
