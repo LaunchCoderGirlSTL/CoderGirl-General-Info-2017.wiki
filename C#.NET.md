@@ -12,7 +12,7 @@ In this course you will be learning about the C# programming language and the Mi
 
 Check for Understanding: 
 
-## Unit 2: Programming Fundamentals I
+## [[Unit 2: Programming Fundamentals I]]
 * **Week 5**: 02/15/2017 – Understanding Data Types and Variables
 * **Week 6**: 02/22/2017 – The If Decision Statement
 * **Week 7**: 03/01/2017 – Operators, Expressions and Statements
