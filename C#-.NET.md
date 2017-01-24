@@ -4,7 +4,7 @@ In this course you will be learning about the C# programming language and the Mi
 
 **Schedule**: January 18, 2017 to June 28, 2017
 
-## [[C# Unit 1: Getting Started with C#/.NET]]
+## [[C# Unit 1: Getting Started]]
 * **Week 1**: 01/18/2017 – Installing Visual Studio
 * **Week 2**: 01/25/2017 – Creating Your First C# Program
 * **Week 3**: 02/01/2017 – Understanding Your First C# Program
