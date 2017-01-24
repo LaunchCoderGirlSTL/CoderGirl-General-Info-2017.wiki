@@ -4,7 +4,7 @@ In this course you will be learning about the C# programming language and the Mi
 
 **Schedule**: January 18, 2017 to June 28, 2017
 
-## [[Unit 1: Getting Started with C#/.NET]]
+## [[C# Unit 1: Getting Started with C#/.NET]]
 * **Week 1**: 01/18/2017 – Installing Visual Studio
 * **Week 2**: 01/25/2017 – Creating Your First C# Program
 * **Week 3**: 02/01/2017 – Understanding Your First C# Program
@@ -13,7 +13,7 @@ In this course you will be learning about the C# programming language and the Mi
 
 Check for Understanding: 
 
-## [[Unit 2: Programming Fundamentals I]]
+## [[C# Unit 2: Programming Fundamentals I]]
 * **Week 6**: 02/22/2017 – The If Decision Statement
 * **Week 7**: 03/01/2017 – Operators, Expressions and Statements
 * **Week 8**: 03/08/2017 – for Iteration Statement
@@ -25,7 +25,7 @@ Check for Understanding:
 
 Check for Understanding: 
 
-## [[Unit 3: Programming Fundamentals II]]
+## [[C# Unit 3: Programming Fundamentals II]]
 * **Week 14**: 04/19/2017 – Understanding Classes
 * **Week 15**: 04/26/2017 – More about Classes and Methods
 * **Week 16**: 05/03/2017 – Understanding Scope and Accessibility Modifiers
@@ -35,7 +35,7 @@ Check for Understanding:
 
 Check for Understanding: 
 
-## [[Unit 4: Advanced Programming]]
+## [[C# Unit 4: Advanced Programming]]
 * **Week 20**: 05/31/2017 – Working with LINQ
 * **Week 21**: 06/07/2017 – Enumerations and the Switch Statement
 * **Week 22**: 06/14/2017 – Gracefully Handling Exceptions
