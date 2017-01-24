@@ -14,3 +14,36 @@ int[] numbers = new int[] {2, 4, 8, 16};
 foreach (int value in numbers)
 ```
 Write an application that creates an array of strings that contains the names of the days of the weeks. Use a foreach statement to print them out.
+
+##Week 9: 03/22/2017 – Defining and Calling Methods
+####Creating and Calling Simple Overloaded Helper Methods
+Now, we begin wading into the topic of methods by creating a helper method to break out code we may need to use in multiple places within our code. We create and call our methods to retrieve a value, create and use input parameters, learn about string formatting, and create overloaded versions of our method.
+•	A method is a block of code that is given a name so that you can call that name from somewhere else
+•	Reasons for using methods
+o	Code reuse (no copy and paste)
+o	One place for updates
+•	We have already been using a method Console.WriteLine 
+•	Specify a return data type (void for none)
+
+```csharp
+static void Main(string[] args)
+{
+	string myValue = myNewMethod();
+	Console.WriteLine(myValue);
+
+	myValue = myNewMethod(“Samuel”);
+	Console.WriteLine(myValue);
+
+	Console.ReadLine();
+}
+private static string myNewMethod()  note camel case naming convention
+{
+	// do work here
+	return “the text returned”;
+}
+private static string myNewMethod(string name)  note same name
+{
+	// do work here
+	return String.Format(“the name is {0}”, name);
+}
+```
