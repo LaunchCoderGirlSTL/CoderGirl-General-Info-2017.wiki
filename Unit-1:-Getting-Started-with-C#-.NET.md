@@ -56,7 +56,7 @@ This lesson teaches you how to create a simple console application.
 * Intellisense
 * Build errors
 
-## **Week 3**: 02/01/2017 – Creating Your First C# Program
+## **Week 3**: 02/01/2017 – Understanding Your First C# Program
 
 ####Understanding Your First C# Program
 Follow an in-depth discussion of each completed action and written line of code. Explore the relationship between the C# code, the C# compiler, and the .NET Framework. The lesson also covers the concept of code blocks at a high level. Finally, the lesson shows you where your project files are stored and the different types of compilation.
@@ -82,6 +82,8 @@ Visual Studio presents templates you can use to create projects. We will create 
 
 
 ## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
+
+## **Week 5**: 02/15/2017 – Understanding Data Types and Variables
 
 ####Declaring Variables and Assigning Values Duration
 Here, we start adding C# syntax to your vocabulary by talking about fundamental building blocks: data types and variables. We also discuss basic topics, such as naming conventions and data type conversions. 
@@ -123,7 +125,7 @@ In this lesson, we discuss how to create a properly formed C# statement. We disc
 * greater than, less than
 * bitwise OR, bitwise AND
 
-## **Week 3**: 02/01/2017 – Understanding Your First C# Program
+
 
 ####For Iterations
 
@@ -168,7 +170,7 @@ numbers.Length;
 
 * **Exercise**: Write an application that creates an array of strings that contains the names of the days of the weeks. Use a foreach statement to print them out.
 
-## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
+
 
 ####Creating and Calling Simple Overloaded Helper Methods
 
