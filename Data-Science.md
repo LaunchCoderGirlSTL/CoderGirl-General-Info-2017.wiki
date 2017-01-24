@@ -1,6 +1,6 @@
 ##Welcome to the Data Science Track at CoderGirl!
 
-[[###Unit 1: Fundamentals]]
+###[[Unit 1: Fundamentals]]
 * Week 1 Data Science Fundamentals
 * Week 2 Introductory Transact SQL
 * Week 3 SQL – Joins, Functions and Set Operators
@@ -23,7 +23,7 @@
 * Week 16 Python Data & Features
 * Week 17 Transforming Data (PCA, Isomap)
 * Week 18 Data Modeling (Clustering, K-Nearest Neighbors, Regression, SVC, Random Forest
-* Week 19	Review Week
+* Week 19 Review Week
 
 ###Unit 4: Final Project
 * Week 20 Evaluating – Cross Validation
