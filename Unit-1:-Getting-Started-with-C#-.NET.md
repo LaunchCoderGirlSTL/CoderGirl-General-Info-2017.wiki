@@ -59,7 +59,7 @@ This lesson teaches you how to create a simple console application.
 ## **Week 3**: 02/01/2017 – Understanding Your First C# Program
 
 ####Understanding Your First C# Program
-Follow an in-depth discussion of each completed action and written line of code. Explore the relationship between the C# code, the C# compiler, and the .NET Framework. The lesson also covers the concept of code blocks at a high level. Finally, the lesson shows you where your project files are stored and the different types of compilation.
+Follow an in-depth discussion of each completed action and written line of code. Explore the relationship between the C# code, the C# compiler, and the .NET Framework. The lesson also covers the concept of code blocks at a high level. 
 * Curly braces define code blocks (method = named block of code)
 * Simple way to keep code organized
 * Talk about what the .NET Framework class library is – a library of code
@@ -68,11 +68,17 @@ Follow an in-depth discussion of each completed action and written line of code.
 * Semicolon – similar to a period at the end of an English sentence
 * Line breaks
 * Indentation – automatic, readability
+
+
+## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
+
+This lesson shows you where your project files are stored and the different types of project templates available.
+
+####Understanding What Code Goes Where
 * Solution Explorer
 * Projects compiled into assemblies
 * Projects grouped into solutions
 * Look at folder structure created (drill down into the debug folder and run the exe)
-
 
 
 ####Other Project Types
@@ -81,26 +87,24 @@ Visual Studio presents templates you can use to create projects. We will create 
 * ASP.NET Web Application
 
 
-## **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
-
 ## **Week 5**: 02/15/2017 – Understanding Data Types and Variables
 
 ####Declaring Variables and Assigning Values Duration
 Here, we start adding C# syntax to your vocabulary by talking about fundamental building blocks: data types and variables. We also discuss basic topics, such as naming conventions and data type conversions. 
 
-Algebra 5 + 7 = x
-```csharp 
-    x = 7; 
-    y = x + 3;
-    Console.WriteLine(y);
-```
 
-* **Variables** are named buckets where you can place stuff
+* **Variables** are named buckets where you can place information.
 
 ```csharp
 int x;
 ```
 
+Now that you have information stored, you can use it like algebra 5 + 7 = x
+```csharp 
+    x = 7; 
+    y = x + 3;
+    Console.WriteLine(y);
+```
 * .NET Framework data types
 * Commenting out code
 
