@@ -1,7 +1,8 @@
-## **Week 1**: 01/18/2017 – Installing Visual Studio & Creating Your First C# Program
-Following the Online Version of This Class
+## **Week 1**: 01/18/2017 – Installing Visual Studio
+####Following the Online Version of This Class
 
 We are going to follow a class published on Microsoft Virtual Academy entitled “C# Fundamentals for Absolute Beginners”: https://mva.microsoft.com/en-US/training-courses/c-fundamentals-for-absolute-beginners-16169
+
 * Log in
 * Look at dashboard
 * Find this class
@@ -10,19 +11,25 @@ We are going to follow a class published on Microsoft Virtual Academy entitled �
 
 If you're not sure which version of Visual Studio to install or how to go about it, this video guides you in the right direction. You may skip this lesson if you already have Visual Studio installed. 
 https://www.visualstudio.com/products/visual-studio-community-vs
-*Install
-*Log in with Microsoft account
-*Find the installed app, pin to taskbar
 
-####Creating Your First C# Program
+* Install
+* Log in with Microsoft account
+* Find the installed app, pin to taskbar
+
+
+## **Week 2**: 01/25/2017 – Creating Your First C# Program
+
+####Creating a Console Application
 
 This lesson teaches you how to create a simple application—first using Windows Notepad and the C# Command Line Compiler, and then by using Visual Studio or Visual C# Community Edition. The video concludes with an explanation of common solutions to the many different problems you might encounter as you first begin writing and compiling code.
 * Take a look at project templates
 * New Console Application project:
     
 ```csharp
-Console.WriteLine(“Hello world”);
-Console.ReadLine();
+{
+   Console.WriteLine(“Hello world”);
+   Console.ReadLine();
+}
 ```
 * Case sensitive
 * Intellisense
@@ -43,9 +50,9 @@ Follow an in-depth discussion of each completed action and written line of code.
 * Projects grouped into solutions
 * Look at folder structure created (drill down into the debug folder and run the exe)
 
-####Quick Overview of the Visual C# Community Edition IDE
+####Quick Overview of the Visual Studio Community IDE
 
-See demonstrations of some common Visual Studio IDE features, various windows, debugging features, code window features, and customizations found in Visual C# Community Edition.
+See demonstrations of some common Visual Studio IDE features, various windows, debugging features, code window features, and customizations found in Visual Studio Community Edition.
 
 * Start Page
 * File/Open solution
@@ -69,15 +76,15 @@ Visual Studio presents templates you can use to create projects. We will create 
 * ASP.NET Web Application
 
 
-## **Week 2**: 01/25/2017 – Declaring Variables and Assigning Values Duration
+## **Week 3**: 02/01/2017 – Declaring Variables and Assigning Values Duration
 ####Declaring Variables and Assigning Values Duration
 Here, we start adding C# syntax to your vocabulary by talking about fundamental building blocks: data types and variables. We also discuss basic topics, such as naming conventions and data type conversions. 
 
-```csharp 
 Algebra 5 + 7 = x
+```csharp 
     x = 7; 
     y = x + 3;
-Console.WriteLine(y);
+    Console.WriteLine(y);
 ```
 
 * **Variables** are named buckets where you can place stuff
