@@ -15,7 +15,7 @@ This course teaches you the basics of web development using HTML, CSS, and JavaS
 ###[[Java]]###
 Java is an object-oriented language with a multitude of applications. In this course, you will learn the fundamentals of the Java language and web application development. Java developers work with data management, reporting, and business workflows. This course is great for programming beginners and will build your skills to a professional level by gradually increasing in difficulty.
 
-###[[C#.NET]]###
+###[[C# .NET]]###
 C# (pronounced C-Sharp) is used primarily on Windows-based machines and has been widely adopted by companies around the world as their software standard.  The .NET Framework is a combination of code and environment that provides a common runtime platform. Similar to Java, application developers can use their C# skills to develop for large server-based systems, desktop applications and even mobile apps. This track is great for someone just getting started with programming and is interested in learning a highly employable language with multiple applications.
 
 ###[[SQL Server & Databases]]###
