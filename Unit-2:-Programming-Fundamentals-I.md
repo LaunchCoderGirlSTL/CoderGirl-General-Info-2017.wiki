@@ -1,3 +1,4 @@
+## **Week 6**: 02/22/2017 – The if Decision Statement
 ##Week 5: 02/15/2017 – Understanding Data Types and Variables
 ####Working with Strings
 Since oftentimes in our applications we'll want to work with string data, this lesson approaches a number of different string manipulations. We look at built-in String methods to manipulate the content inside of a literal string and at the StringBuilder class for concatenating many strings together in a memory and resource-friendly manner.
