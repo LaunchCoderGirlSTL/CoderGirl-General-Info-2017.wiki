@@ -73,15 +73,13 @@ public abstract string FormatMe();
 ####Understanding Namespaces and Adding References to Assemblies
 In this lesson, we explain how Namespaces allow us to disambiguate classes that may share the same name. And we explain how the .NET Framework Class Library is so large that including all its classes in every application you write is a waste of system resources.
 
-## **Week 19**: 05/24/2017 – Creating and Adding References to Assemblies
 
 
 ####But Wait, There’s Free Stuff Too
 We will take a look at Nuget and browse through code that’s already been written for you! Faster to the finish line.
 
 
-
-## **Week 20**: 05/31/2017 – Working with Collections
+## **Week 19**: 05/24/2017 – Working with Collections
 
 ####Working with Collections
 Collections are a more powerful form of arrays. In this lesson, we demonstrate an "old style" collection (pointing out its limitations), along with several of the newer, strongly typed generic collections (List<T> and Dictionary<T1, T2>) utilizing the generics syntax.
