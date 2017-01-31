@@ -1,5 +1,5 @@
 ##Welcome to the Data Science Track at CoderGirl!
-* ###[[Unit 1: Fundamentals]]
+###[[Unit 1: Fundamentals]]
 * Week 1 Data Science Fundamentals
 * Week 2 Introductory Transact SQL
 * Week 3 SQL – Joins, Functions and Set Operators
