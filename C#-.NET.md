@@ -11,7 +11,7 @@ In this course you will be learning about the C# programming language and the Mi
 * **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
 * **Week 5**: 02/15/2017 – Understanding Data Types and Variables
 
-**Check for Understanding:** At this point, each student should have the knowledge to create an application (Console application) that prompts the user for input and prints a response.
+**Check for Understanding:** At this point, each student should have the knowledge to create a simple application (Console application) that prompts the user for input and prints a response.
 
 ## [[C# Unit 2: Programming Fundamentals I]]
 * **Week 6**: 02/22/2017 – The If Decision Statement
@@ -23,7 +23,7 @@ In this course you will be learning about the C# programming language and the Mi
 * **Week 12**: 04/05/2017 – Working with Strings
 * **Week 13**: 04/12/2017 – Working with Dates and Times
 
-Check for Understanding: 
+**Check for Understanding:** At this point, each student should have the knowledge to create an application (Console application) that implements custom algorithms to perform activities.
 
 ## [[C# Unit 3: Programming Fundamentals II]]
 * **Week 14**: 04/19/2017 – Understanding Classes
@@ -33,7 +33,7 @@ Check for Understanding:
 * **Week 18**: 05/17/2017 – Creating and Adding References to Assemblies
 * **Week 19**: 05/24/2017 – Working with Collections
 
-Check for Understanding: 
+**Check for Understanding:** At this point, each student should have the knowledge to create a complete application (Console application) that can take advantage of the .NET Framework to model business issues.
 
 ## [[C# Unit 4: Advanced Programming]]
 * **Week 20**: 05/31/2017 – Working with LINQ
@@ -42,7 +42,7 @@ Check for Understanding:
 * **Week 23**: 06/21/2017 – Understanding Events and Event-Driven Programming
 * **Week 24**: 06/28/2017 – Reading and Writing to a Database
 
-Check for Understanding: 
+**Check for Understanding:** At this point, each student should have the knowledge to create a fully functional complex application (Console application) that can provide value to a business as a solution to a business need.
 
 Meet the Mentors
 
