@@ -48,41 +48,41 @@ This learning track will the User Experience (UX) Research and Design Micro Mast
  * Assignment: 10,000 Floor Elevator, Part 2
 
 ##**Week 3**
-**Lecture:** Review concepts, answer questions, work problem(s) together
-**Assignment:** 
+* **Lecture:** Review concepts, answer questions, work problem(s) together
+* **Assignment:** 
 Principles of Designing for Humans: https://www.edx.org/course/principles-designing-humans-michiganx-ux503x
-* Identify key features of human behavior and describe their impact on the design of interactive systems
-* Critique and design interactive systems based on human capabilities and behavior
+ * Identify key features of human behavior and describe their impact on the design of interactive systems
+ * Critique and design interactive systems based on human capabilities and behavior
 
 ##**Week 4**
-**Lecture:** Review concepts, answer questions, work problem(s) together
-**Assignment:** 
+* **Lecture:** Review concepts, answer questions, work problem(s) together
+* **Assignment:** 
 Principles of Designing for Humans: https://www.edx.org/course/principles-designing-humans-michiganx-ux503x
-* Describe themes from social sciences and human computer interaction and how they relate to interactive system design
+ * Describe themes from social sciences and human computer interaction and how they relate to interactive system design
 
 ##**Week 5**
-**Lecture:** Review concepts, answer questions, work problem(s) together
-**Assignment:** 
+* **Lecture:** Review concepts, answer questions, work problem(s) together
+* **Assignment:** 
 Principles of Designing for Humans: https://www.edx.org/course/principles-designing-humans-michiganx-ux503x
  * Learn to use checklists and formal analysis methods
 
 ##**Week 6**
-**Lecture:** Review concepts, answer questions, work problem(s) together
-**Assignment:** 
+* **Lecture:** Review concepts, answer questions, work problem(s) together
+* **Assignment:** 
 Evaluating Designs with Users: https://www.edx.org/course/evaluating-designs-users-michiganx-ux504x
-* Different approaches to usability testing and their appropriate use
+ * Different approaches to usability testing and their appropriate use
 
 
 ##**Week 7**
-**Lecture:** Review concepts, answer questions, work problem(s) together
-**Assignment:** 
+* **Lecture:** Review concepts, answer questions, work problem(s) together
+* **Assignment:** 
 Evaluating Designs with Users: https://www.edx.org/course/evaluating-designs-users-michiganx-ux504x
-* How to design an effective usability test
-* How to run an effective usability test to get the most information possible out of each encounter
+ * How to design an effective usability test
+ * How to run an effective usability test to get the most information possible out of each encounter
 
 ##**Week 8**
-**Lecture:** Review concepts, answer questions, work problem(s) together
-**Assignment:**
+ * **Lecture:** Review concepts, answer questions, work problem(s) together
+ * **Assignment:**
 Evaluating Designs with Users: https://www.edx.org/course/evaluating-designs-users-michiganx-ux504x
-* Analyze and report on usability testing
+ * Analyze and report on usability testing
 
