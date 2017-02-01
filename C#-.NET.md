@@ -11,7 +11,7 @@ In this course you will be learning about the C# programming language and the Mi
 * **Week 4**: 02/08/2017 – Working with Code Files, Projects and Solutions
 * **Week 5**: 02/15/2017 – Understanding Data Types and Variables
 
-Check for Understanding: At this point, each student should have the knowledge to create an application (Console application) that prompts the user for input and prints a response.
+**Check for Understanding:** At this point, each student should have the knowledge to create an application (Console application) that prompts the user for input and prints a response.
 
 ## [[C# Unit 2: Programming Fundamentals I]]
 * **Week 6**: 02/22/2017 – The If Decision Statement
