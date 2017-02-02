@@ -57,41 +57,43 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
-   1. Module 3: Querying Multiple Tables with Joins 
-       * Introduction to Joins
-           * Inner Joins
-           * Outer Joins
-           * Cross Joins
-       * Complete Review: Querying Multiple Tables with Joins
-   2. Module 4: Using Set Operators 
-           * Union Queries
-           * Intersect & Except Queries
-     * Complete Review for Using Set Operators 
-   3. Module 5: Using Functions and Aggregated Data 
-           * Introduction to Functions
-           * Scalar
-           * Logical
-           * Window
-           * Aggregate
-           * Grouping Aggregated Data
-           * Filtering Groups
+1. Module 3: Querying Multiple Tables with Joins 
+    * Introduction to Joins
+        * Inner Joins
+        * Outer Joins
+        * Cross Joins
+    * Complete Review: Querying Multiple Tables with Joins
+2. Module 4: Using Set Operators 
+        * Union Queries
+        * Intersect & Except Queries
+    * Complete Review for Using Set Operators 
+3. Module 5: Using Functions and Aggregated Data 
+        * Introduction to Functions
+        * Scalar
+        * Logical
+        * Window
+        * Aggregate
+        * Grouping Aggregated Data
+        * Filtering Groups
+
+
 ##Week 4:
-* **Lecture*: Review concepts, answer questions, work problem(s) together
-* **Assignment*:
+* **Lecture: Review concepts, answer questions, work problem(s) together**
+* **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
 Week 2 Statistics & Probability I
-    1. Statistical Thinking for Data Science
-         * Introduction
-         * Statistical Thinking for Data Science
-    2. Numerical Data 1 - Simple Visualization and Summaries
-          * Numerical Data 1 - Simple Visualization and Summaries
-      * Complete 2 assignments on Mathematical Notation
-    3. Numerical Data 2 - Simple Visualization and Summaries
-Numerical Data 2 - Simple Visualization and Summaries
-Learning Activity: Create side-by-side boxplots for comparison.
-* Numerical Data 3 - Association
+1.  Statistical Thinking for Data Science
+        * Introduction
+        * Statistical Thinking for Data Science
+2.  Numerical Data 1 - Simple Visualization and Summaries
+        * Numerical Data 1 - Simple Visualization and Summaries
+        * Complete 2 assignments on Mathematical Notation
+3.  Numerical Data 2 - Simple Visualization and Summaries
+        * Numerical Data 2 - Simple Visualization and Summaries
+        *Learning Activity: Create side-by-side boxplots for comparison.
+4.  Numerical Data 3 - Association
 Numerical Data 3 Association Part 1
 Numerical Data 3 Association Part 2
 * Data Collection – Sampling
