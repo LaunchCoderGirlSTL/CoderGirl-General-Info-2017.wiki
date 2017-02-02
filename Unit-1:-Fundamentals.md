@@ -32,27 +32,27 @@
 
 
 ##Week 2
-* *Lecture*: Review concepts, answer questions, work problem(s) together
-* *Assignment*:
+* **Lecture**: Review concepts, answer questions, work problem(s) together
+* **Assignment**:
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
 Section 1
    1.Module 1: Introduction to Transact SQL (View Demos and Summaries too)
-      * Getting Started with Transact SQL
-      * The Select Statement
-      * Using Select
-      * Working with Data Types
-      * Working with Nulls
-   2. Complete Review: Introduction to SQL
+         * Getting Started with Transact SQL
+         * The Select Statement
+         * Using Select
+         * Working with Data Types
+         * Working with Nulls
+      * Complete Review: Introduction to SQL
    3. Module 2: Querying Tables with Select (View Demos and Summaries too)
-       * Removing Duplicates
-       * Sorting Results
-       * Filtering and Using Predicates
-   4. Complete Lab & Review for Querying Tables with Select
+         * Removing Duplicates
+         * Sorting Results
+         * Filtering and Using Predicates
+     * Complete Lab & Review for Querying Tables with Select
  ##Week 3
-Lecture: Review concepts, answer questions, work problem(s) together
-Assignment:
+* **Lecture: Review concepts, answer questions, work problem(s) together**
+* **Assignment**:
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
@@ -62,33 +62,33 @@ Section 2
            * Inner Joins
            * Outer Joins
            * Cross Joins
-   2. Complete Review: Querying Multiple Tables with Joins
+       * Complete Review: Querying Multiple Tables with Joins
    3. Module 4: Using Set Operators (View Demos and Summaries too)
-       * Union Queries
-       * Intersect & Except Queries
-   4. Complete Review for Using Set Operators 
+           * Union Queries
+           * Intersect & Except Queries
+     * Complete Review for Using Set Operators 
    5. Module 5: Using Functions and Aggregated Data 
-       * Introduction to Functions
-       * Scalar
-       * Logical
-       * Window
-       * Aggregate
-       * Grouping Aggregated Data
-       * Filtering Groups
+           * Introduction to Functions
+           * Scalar
+           * Logical
+           * Window
+           * Aggregate
+           * Grouping Aggregated Data
+           * Filtering Groups
 ##Week 4:
 * **Lecture*: Review concepts, answer questions, work problem(s) together
 * **Assignment*:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-1. Week 2 Statistics & Probability I
-      * Statistical Thinking for Data Science
-      * Introduction
-..1.Statistical Thinking for Data Science
-* Numerical Data 1 - Simple Visualization and Summaries
-Numerical Data 1 - Simple Visualization and Summaries
-Complete 2 assignments on Mathematical Notation
-* Numerical Data 2 - Simple Visualization and Summaries
+Week 2 Statistics & Probability I
+    1. Statistical Thinking for Data Science
+         * Introduction
+         * Statistical Thinking for Data Science
+    2. Numerical Data 1 - Simple Visualization and Summaries
+          * Numerical Data 1 - Simple Visualization and Summaries
+      * Complete 2 assignments on Mathematical Notation
+    3. Numerical Data 2 - Simple Visualization and Summaries
 Numerical Data 2 - Simple Visualization and Summaries
 Learning Activity: Create side-by-side boxplots for comparison.
 * Numerical Data 3 - Association
