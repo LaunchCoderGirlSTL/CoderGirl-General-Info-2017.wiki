@@ -31,71 +31,72 @@
 
 
 
-Week 2
-Lecture: Review concepts, answer questions, work problem(s) together
-Assignment:
+##Week 2
+* **Lecture*: Review concepts, answer questions, work problem(s) together
+* **Assignment*:
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
 Section 1
-Module 1: Introduction to Transact SQL (View Demos and Summaries too)
-Getting Started with Transact SQL
-The Select Statement
-Using Select
-Working with Data Types
-Working with Nulls
-Complete Review: Introduction to SQL
-Module 2: Querying Tables with Select (View Demos and Summaries too)
-Removing Duplicates
-Sorting Results
-Filtering and Using Predicates
-Complete Lab & Review for Querying Tables with Select
-Week 3
+   1.Module 1: Introduction to Transact SQL (View Demos and Summaries too)
+      * Getting Started with Transact SQL
+      * The Select Statement
+      * Using Select
+      * Working with Data Types
+      * Working with Nulls
+   2. Complete Review: Introduction to SQL
+   3. Module 2: Querying Tables with Select (View Demos and Summaries too)
+       * Removing Duplicates
+       * Sorting Results
+       * Filtering and Using Predicates
+   4. Complete Lab & Review for Querying Tables with Select
+ ##Week 3
 Lecture: Review concepts, answer questions, work problem(s) together
 Assignment:
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
 Section 2
-Module 3: Querying Multiple Tables with Joins (View Demos and Summaries too)
-Introduction to Joins
-Inner Joins
-Outer Joins
-Cross Joins
-Complete Review: Querying Multiple Tables with Joins
-Module 4: Using Set Operators (View Demos and Summaries too)
-Union Queries
-Intersect & Except Queries
-Complete Review for Using Set Operators 
-Module 5: Using Functions and Aggregated Data 
-Introduction to Functions
-Scalar
-Logical
-Window
-Aggregate
-Grouping Aggregated Data
-Filtering GroupsWeek 4:
-Lecture: Review concepts, answer questions, work problem(s) together
-Assignment:
+   1. Module 3: Querying Multiple Tables with Joins (View Demos and Summaries too)
+       * Introduction to Joins
+       * Inner Joins
+       * Outer Joins
+       * Cross Joins
+   2. Complete Review: Querying Multiple Tables with Joins
+   3. Module 4: Using Set Operators (View Demos and Summaries too)
+       * Union Queries
+       * Intersect & Except Queries
+   4. Complete Review for Using Set Operators 
+   5. Module 5: Using Functions and Aggregated Data 
+       * Introduction to Functions
+       * Scalar
+       * Logical
+       * Window
+       * Aggregate
+       * Grouping Aggregated Data
+       * Filtering Groups
+##Week 4:
+* **Lecture*: Review concepts, answer questions, work problem(s) together
+* **Assignment*:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-Week 2 Statistics & Probability I
-2a Statistical Thinking for Data Science
-Introduction
-Statistical Thinking for Data Science
-2b Numerical Data 1 - Simple Visualization and Summaries
+1. Week 2 Statistics & Probability I
+      * Statistical Thinking for Data Science
+      * Introduction
+..1.Statistical Thinking for Data Science
+* Numerical Data 1 - Simple Visualization and Summaries
 Numerical Data 1 - Simple Visualization and Summaries
 Complete 2 assignments on Mathematical Notation
-2c Numerical Data 2 - Simple Visualization and Summaries
+* Numerical Data 2 - Simple Visualization and Summaries
 Numerical Data 2 - Simple Visualization and Summaries
 Learning Activity: Create side-by-side boxplots for comparison.
-2d Numerical Data 3 - Association
+* Numerical Data 3 - Association
 Numerical Data 3 Association Part 1
 Numerical Data 3 Association Part 2
-2e Data Collection – Sampling
+* Data Collection – Sampling
 Data Collection – Sampling
-2f Introduction to Probability
+* Introduction to Probability
 Introduction to Probability
 2f Assignment
 2g Statistical Inference - Confidence Intervals
@@ -117,20 +118,20 @@ Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
 Week 3 Statistics & Probability II
-3a Conditional Probability
-3b Bayes' Formula & Assignment
-3c Studying Association: Two-way Table
-3d Studying Association: Chi-square Test of Independence
-3e Studying Association: One-way Analysis of Variance
-3f Regression Analysis 1 and 2
-3g Regression Analysis 3 and 4
-3h Regression Analysis 4 and Concluding Remarks
-3i Types of Data Analytics
-3j Clustering Text
-3k Topic Modeling
-3l Metrics for Label Description
-3l Assignment II
-3m Concluding Remarks
+ Conditional Probability
+ Bayes' Formula & Assignment
+ Studying Association: Two-way Table
+ Studying Association: Chi-square Test of Independence
+ Studying Association: One-way Analysis of Variance
+ Regression Analysis 1 and 2
+ Regression Analysis 3 and 4
+ Regression Analysis 4 and Concluding Remarks
+ Types of Data Analytics
+ Clustering Text
+ Topic Modeling
+ Metrics for Label Description
+ Assignment II
+ Concluding Remarks
 Week 6:
 Lecture: Review concepts, answer questions, work problem(s) together
 Assignment:
