@@ -37,7 +37,7 @@
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
-1.  Module 1: Introduction to Transact SQL (View Demos and Summaries too)
+1.  Module 1: Introduction to Transact SQL 
     * Getting Started with Transact SQL
         * The Select Statement
         * Using Select
@@ -45,8 +45,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
         * Working with Nulls
     * Complete Review: Introduction to SQL
  
-2.  Module 2: Querying Tables with Select 
-     *(View Demos and Summaries too) 
+2.  Module 2: Querying Tables with Select   
         * Removing Duplicates
         * Sorting Results
         * Filtering and Using Predicates
@@ -58,18 +57,17 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
-Section 2
-   1. Module 3: Querying Multiple Tables with Joins (View Demos and Summaries too)
+   1. Module 3: Querying Multiple Tables with Joins 
        * Introduction to Joins
            * Inner Joins
            * Outer Joins
            * Cross Joins
        * Complete Review: Querying Multiple Tables with Joins
-   3. Module 4: Using Set Operators (View Demos and Summaries too)
+   2. Module 4: Using Set Operators 
            * Union Queries
            * Intersect & Except Queries
      * Complete Review for Using Set Operators 
-   5. Module 5: Using Functions and Aggregated Data 
+   3. Module 5: Using Functions and Aggregated Data 
            * Introduction to Functions
            * Scalar
            * Logical
