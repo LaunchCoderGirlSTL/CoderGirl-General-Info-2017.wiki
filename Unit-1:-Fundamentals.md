@@ -85,14 +85,14 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
 Week 2 Statistics & Probability I
 1.  Statistical Thinking for Data Science
-        * Introduction
-        * Statistical Thinking for Data Science
+     * Introduction
+         * Statistical Thinking for Data Science
 2.  Numerical Data 1 - Simple Visualization and Summaries
-        * Numerical Data 1 - Simple Visualization and Summaries
-        * Complete 2 assignments on Mathematical Notation
+         * Numerical Data 1 - Simple Visualization and Summaries
+         * Complete 2 assignments on Mathematical Notation
 3.  Numerical Data 2 - Simple Visualization and Summaries
-        * Numerical Data 2 - Simple Visualization and Summaries
-        *Learning Activity: Create side-by-side boxplots for comparison.
+         * Numerical Data 2 - Simple Visualization and Summaries
+         *Learning Activity: Create side-by-side boxplots for comparison.
 4.  Numerical Data 3 - Association
 Numerical Data 3 Association Part 1
 Numerical Data 3 Association Part 2
