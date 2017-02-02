@@ -63,8 +63,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
          * Outer Joins
          * Cross Joins
      * Complete Review: Querying Multiple Tables with Joins
-2.  Module 4: Using Set Operators 
-     *Intro 
+2.  Module 4: Using Set Operators  
          * Union Queries
          * Intersect & Except Queries
      * Complete Review for Using Set Operators 
