@@ -46,7 +46,8 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
     * Complete Review: Introduction to SQL
  
 2.  Module 2: Querying Tables with Select   
-        * Removing Duplicates
+        
+* Removing Duplicates
         * Sorting Results
         * Filtering and Using Predicates
      * Complete Lab & Review for Querying Tables with Select
