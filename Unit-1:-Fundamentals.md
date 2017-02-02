@@ -32,8 +32,8 @@
 
 
 ##Week 2
-* **Lecture*: Review concepts, answer questions, work problem(s) together
-* **Assignment*:
+* *Lecture*: Review concepts, answer questions, work problem(s) together
+* *Assignment*:
 Querying with Transact SQL DAT201x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
@@ -59,9 +59,9 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 Section 2
    1. Module 3: Querying Multiple Tables with Joins (View Demos and Summaries too)
        * Introduction to Joins
-       * Inner Joins
-       * Outer Joins
-       * Cross Joins
+           * Inner Joins
+           * Outer Joins
+           * Cross Joins
    2. Complete Review: Querying Multiple Tables with Joins
    3. Module 4: Using Set Operators (View Demos and Summaries too)
        * Union Queries
