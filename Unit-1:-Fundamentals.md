@@ -46,11 +46,11 @@ Section 1
         * Working with Nulls
      * Complete Review: Introduction to SQL
  2. Module 2: Querying Tables with Select (View Demos and Summaries too)
-         * Removing Duplicates
-         * Sorting Results
-         * Filtering and Using Predicates
+        * Removing Duplicates
+        * Sorting Results
+        * Filtering and Using Predicates
      * Complete Lab & Review for Querying Tables with Select
- ##Week 3
+##Week 3
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Querying with Transact SQL DAT201x (Microsoft)
