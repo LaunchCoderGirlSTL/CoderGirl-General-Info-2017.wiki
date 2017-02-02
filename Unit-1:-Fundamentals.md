@@ -39,11 +39,11 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
 
 Section 1
    1.Module 1: Introduction to Transact SQL (View Demos and Summaries too)
-         * Getting Started with Transact SQL
-         * The Select Statement
-         * Using Select
-         * Working with Data Types
-         * Working with Nulls
+        * Getting Started with Transact SQL
+        * The Select Statement
+        * Using Select
+        * Working with Data Types
+        * Working with Nulls
       * Complete Review: Introduction to SQL
    3. Module 2: Querying Tables with Select (View Demos and Summaries too)
          * Removing Duplicates
