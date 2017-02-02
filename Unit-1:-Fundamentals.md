@@ -45,11 +45,13 @@ Section 1
         * Working with Data Types
         * Working with Nulls
      * Complete Review: Introduction to SQL
- 2. Module 2: Querying Tables with Select (View Demos and Summaries too)
+ 
+2. Module 2: Querying Tables with Select (View Demos and Summaries too)
         * Removing Duplicates
         * Sorting Results
         * Filtering and Using Predicates
-     * Complete Lab & Review for Querying Tables with Select
+    * Complete Lab & Review for Querying Tables with Select
+
 ##Week 3
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
