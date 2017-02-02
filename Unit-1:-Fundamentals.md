@@ -46,7 +46,7 @@ Section 1
         * Working with Nulls
      * Complete Review: Introduction to SQL
  
-2. Module 2: Querying Tables with Select 
+ 2. Module 2: Querying Tables with Select 
     *(View Demos and Summaries too) 
         * Removing Duplicates
         * Sorting Results
