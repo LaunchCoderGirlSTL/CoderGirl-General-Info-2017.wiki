@@ -64,7 +64,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
 
 1. FINAL QUIZ & PROJECT
 2. PLANNING FOR PROJECT COHORT
-  *Extra Credit:
+  * Extra Credit:
 Principles of Machine Learning DAT203.2x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT203.2x+6T2016/info
 Modules 4,5,6
