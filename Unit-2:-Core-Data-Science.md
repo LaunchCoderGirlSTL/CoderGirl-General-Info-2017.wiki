@@ -70,7 +70,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Using Code in Azure ML
         * Jupyter Notebooks
         * Creating a Machine Learning Model
-    * Lab
+        * Lab
 2. Probability and Statistics for Data Science
     * Probability and Statistics for Data Science
         * Introduction to Probability
@@ -89,7 +89,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
        * Correlation
        * Viewing Correlation
        * Simpson’s Paradox
-    *Lab
+       *Lab
 
 
 ##Week 11 :
@@ -112,7 +112,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Type 1 and Type 2 Errors
         * Demo: Hypothesis Testing
         * Misconceptions About Hypothesis Testing
-    * Lab
+        * Lab
 
 
 ##Week 12:
@@ -137,7 +137,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Plotting in Python
         * Demo Plotting in Python
         * Demo: Plotting in Azure ML
-    * Lab
+        * Lab
 
 
 ##Week 13:
@@ -165,7 +165,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Introduction to Data Scaling
         * Demo: Scaling Data in Azure ML
         * Demo: Scaling Data in Python
-    * Lab
+        * Lab
 
 
 ##Week 14:
@@ -196,4 +196,4 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
 ##Week 15:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
-1. REVIEW WEEK
+ 1. REVIEW WEEK
