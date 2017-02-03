@@ -6,16 +6,16 @@ Programming with Python for Data Science DAT210x (Microsoft)
 https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
 
 1. The Big Picture
-* Data Science and Analysis
-* Machine Learning
-* The Possibilities (Lecture, Reading & Knowledge Check)
+ * Data Science and Analysis
+ * Machine Learning
+ * The Possibilities (Lecture, Reading & Knowledge Check)
 2. Data And Features
-* Features Premiere
-* Determining Features
-* Manipulating Data
-* Feature Regression
-* Wrangling Data
-* Data Features
+ * Features Premiere
+ * Determining Features
+ * Manipulating Data
+ * Feature Regression
+ * Wrangling Data
+ * Data Features
 
 ##Week 17:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
