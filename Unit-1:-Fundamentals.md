@@ -100,7 +100,7 @@ Week 2 Statistics & Probability I
         * Numerical Data 3 Association Part 1
         * Numerical Data 3 Association Part 2
 5. Data Collection 
-        * Sampling
+    * Sampling
 6. Introduction to Probability
    *  Probability
      * Assignment
