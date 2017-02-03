@@ -66,6 +66,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
     * Random Forest
     * Lab
 
+
 ##Week 19:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
