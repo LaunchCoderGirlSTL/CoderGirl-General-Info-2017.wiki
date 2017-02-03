@@ -27,7 +27,7 @@
 * Week 18 Data Modeling (Clustering, K-Nearest Neighbors, Regression, SVC, Random Forest
 * Week 19 Review Week
 
-###Unit 4: Final Project
+###[[Unit 4: Final Project]]
 * Week 20 Evaluating – Cross Validation
 * Week 21 Final Quiz & Project
 * Week 22 Model Improvement
