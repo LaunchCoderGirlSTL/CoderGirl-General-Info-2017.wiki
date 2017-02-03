@@ -147,7 +147,6 @@ Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
 1. Week 4 Exploratory Data Analysis and Visualization 
-     *Exploratory Data Analysis and Visualization
         * Graphs Are Comparisons
         * Use Data To Answer Questions
         * A Case Example
@@ -167,7 +166,6 @@ Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
 1. Week 4 Introduction to Bayesian Modeling
-     *Introduction to Bayesian Modeling
         * Probability Calibration
         * Probability As Measurement of Uncertainty
         * Bayesian Inference & Assignment
