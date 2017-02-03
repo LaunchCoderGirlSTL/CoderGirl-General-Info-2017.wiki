@@ -94,7 +94,7 @@ Week 2 Statistics & Probability I
      *  Complete 2 assignments on Mathematical Notation
 3. Numerical Data 2 
    * Simple Visualization and Summaries
-     *Learning Activity: Create side-by-side boxplots for comparison.
+   *Learning Activity: Create side-by-side boxplots for comparison.
 4.  Numerical Data 3 
      * Association
         * Numerical Data 3 Association Part 1
