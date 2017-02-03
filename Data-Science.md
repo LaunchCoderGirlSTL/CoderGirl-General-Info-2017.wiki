@@ -11,7 +11,7 @@
 * Week 6 Data Visualization
 * Week 7 Bayesian Modeling
 
-###Unit 2: Core Data Science
+###[[Unit 2: Core Data Science]]
 * Week 8 Python Basics
 * Week 9 Python - Numpy, Plotting, Pandas
 * Week 10 Statistics using Python
