@@ -1,4 +1,5 @@
 ##Week 8:
+
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Intro to Python for Data Science DAT208x (Microsoft)
@@ -24,6 +25,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info
         * Lab: Packages
 
 ##Week 9:
+
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Intro to Python for Data Science DAT208x (Microsoft)
@@ -50,6 +52,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info
         * Lab
 
 ##Week 10:
+
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 **Assignment**:
 https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
@@ -85,7 +88,9 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Simpson’s Paradox
      *Lab
 
+
 ##Week 11:
+
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Data Science Essentials DAT203.1x (Microsoft)
@@ -131,6 +136,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
 
 
 ##Week 13:
+
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Data Science Essentials DAT203.1x (Microsoft)
@@ -157,6 +163,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
     * Lab
 
 ##Week 14:
+
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Data Science Essentials DAT203.1x (Microsoft)
