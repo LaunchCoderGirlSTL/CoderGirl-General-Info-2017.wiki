@@ -38,6 +38,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info
         * 2D Numpy Arrays
         * Lab
 2. Basic Statistics with Numpy
+     * Basic Statistics
         * Lab
         * Plotting with Matplotlib
         * Basic Plot with matplotlib
@@ -195,4 +196,4 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
 ##Week 15:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
-* REVIEW WEEK
+1. REVIEW WEEK
