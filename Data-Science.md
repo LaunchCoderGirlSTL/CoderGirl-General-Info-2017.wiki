@@ -21,7 +21,7 @@
 * Week 14 Machine Learning
 * Week 15 Review Week
 
-###Unit 3: Applied Data Science
+###[[Unit 3: Applied Data Science]]
 * Week 16 Python Data & Features
 * Week 17 Transforming Data (PCA, Isomap)
 * Week 18 Data Modeling (Clustering, K-Nearest Neighbors, Regression, SVC, Random Forest
