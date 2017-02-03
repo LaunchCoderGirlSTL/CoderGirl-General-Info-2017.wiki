@@ -64,7 +64,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
          * Cross Joins
      * Complete Review: Querying Multiple Tables with Joins
 2.  Module 4: Using Set Operators  
-         * Union Queries
+     * Union Queries
          * Intersect & Except Queries
      * Complete Review for Using Set Operators 
 3.  Module 5: Using Functions and Aggregated Data 
@@ -113,64 +113,71 @@ Statistical Inference - Confidence Intervals
 2m Assignment
 2l Lessons Learnt from OMOP Experiments
 2n Lessons Learnt from OMOP Experiments
-2m P-value CalibrationWeek 5:
-Lecture: Review concepts, answer questions, work problem(s) together
-Assignment:
+2m P-value Calibration
+
+##Week 5:
+* **Lecture: Review concepts, answer questions, work problem(s) together**
+* **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-Week 3 Statistics & Probability II
- Conditional Probability
- Bayes' Formula & Assignment
- Studying Association: Two-way Table
- Studying Association: Chi-square Test of Independence
- Studying Association: One-way Analysis of Variance
- Regression Analysis 1 and 2
- Regression Analysis 3 and 4
- Regression Analysis 4 and Concluding Remarks
- Types of Data Analytics
- Clustering Text
- Topic Modeling
- Metrics for Label Description
- Assignment II
- Concluding Remarks
-Week 6:
-Lecture: Review concepts, answer questions, work problem(s) together
-Assignment:
+1.  Week 3 Statistics & Probability II
+     * Statistics & Probability II
+         * Conditional Probability
+         * Bayes' Formula & Assignment
+         * Studying Association: Two-way Table
+         * Studying Association: Chi-square Test of Independence
+         * Studying Association: One-way Analysis of Variance
+         * Regression Analysis 1 and 2
+         * Regression Analysis 3 and 4
+         * Regression Analysis 4 and Concluding Remarks
+         * Types of Data Analytics
+         * Clustering Text
+         * Topic Modeling
+         * Metrics for Label Description
+         * Assignment II
+         * Concluding Remarks
+
+
+##Week 6:
+* **Lecture: Review concepts, answer questions, work problem(s) together**
+* **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-Week 4 Exploratory Data Analysis and Visualization 
-4a Graphs Are Comparisons
-4b Use Data To Answer Questions
-4c A Case Example
-4d Decision Making Process of Data Visualization 1
-4e Decision Making Process of Data Visualization 2 & Assignment
-4f Decision Making Process Main Worked Example & Assignment
-4g Why Visualize Data Worked Example 1
-4h Why Visualize Data Worked Example 2 & Assignment 1 & 2
-4i Dashboards
-4j Dashboards Worked Example 1
-4k Dashboards Worked Example 2
-Week 7:
-Lecture: Review concepts, answer questions, work problem(s) together
-Assignment:
+1.  Week 4 Exploratory Data Analysis and Visualization 
+     *Exploratory Data Analysis and Visualization
+        *  Graphs Are Comparisons
+        *  Use Data To Answer Questions
+        *  A Case Example
+        *  Decision Making Process of Data Visualization 1
+        *  Decision Making Process of Data Visualization 2 & Assignment
+        *  Decision Making Process Main Worked Example & Assignment
+        *  Why Visualize Data Worked Example 1
+        *  Why Visualize Data Worked Example 2 & Assignment 1 & 2
+        *  Dashboards
+        *  Dashboards Worked Example 1
+        *  Dashboards Worked Example 2
+
+##Week 7:
+* **Lecture: Review concepts, answer questions, work problem(s) together**
+* **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-Week 5 Introduction to Bayesian Modeling
-5a Introduction to Bayesian Modeling
-5b Probability Calibration
-5c Probability As Measurement of Uncertainty
-5d Bayesian Inference & Assignment
-5e How To Use Prior Information & Assignment
-5f Bayesian Modeling in Practice
-5g Business Applications in Bayesian Statistics Introduction
-5h Data Collection and Model Building 1
-5i Data Collection and Model Building 2
-5j Model Building Review & Assignment
-5k Model Insights 1
-5k Model Insights 1 & Assignment
-5m Example Modeling Museum Membership Renewal
-5n Example Modeling User Behavior on a Deals Website
+1.  Week 4 Introduction to Bayesian Modeling
+     *Introduction to Bayesian Modeling
+        * Probability Calibration
+        *  Probability As Measurement of Uncertainty
+        *  Bayesian Inference & Assignment
+        *  How To Use Prior Information & Assignment
+        *  Bayesian Modeling in Practice
+        *  Business Applications in Bayesian Statistics Introduction
+        *  Data Collection and Model Building 1
+        *  Data Collection and Model Building 2
+        *  Model Building Review & Assignment
+        *  Model Insights 1
+        *  Model Insights 1 & Assignment
+        *  Example Modeling Museum Membership Renewal
+        *  Example Modeling User Behavior on a Deals Website
 
