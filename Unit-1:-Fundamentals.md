@@ -87,34 +87,35 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 Week 2 Statistics & Probability I
 
 1. Statistical Thinking for Data Science
-        *  Statistical Thinking for Data Science
-2. Numerical Data 1 - Simple Visualization and Summaries
-        *  Numerical Data 1 - Simple Visualization and Summaries
-        *  Complete 2 assignments on Mathematical Notation
-3. Numerical Data 2 - Simple Visualization and Summaries
-        * Simple Visualization and Summaries
-        *Learning Activity: Create side-by-side boxplots for comparison.
-4.  Numerical Data 3 - Association
+  * Introduction      
+  *  Statistical Thinking for Data Science
+2. Numerical Data 1 
+   *  Simple Visualization and Summaries
+     *  Complete 2 assignments on Mathematical Notation
+3. Numerical Data 2 
+   * Simple Visualization and Summaries
+     *Learning Activity: Create side-by-side boxplots for comparison.
+4.  Numerical Data 3 
+     * Association
         * Numerical Data 3 Association Part 1
         * Numerical Data 3 Association Part 2
-5. Data Collection – Sampling
-         * Data Collection – Sampling
+5. Data Collection 
+        * Sampling
 6. Introduction to Probability
-7. Introduction to Probability
-2f Assignment
-2g Statistical Inference - Confidence Intervals
-Statistical Inference - Confidence Intervals
-2h Statistical Inference - Significance tests
-2i Status of Current Observational Health Studies
-2k Introduction
-2k Status of Current Observational Health Studies
-2j Statistical Terms Explained
-2k Unknown Characteristics of Observational Health Studies
-2m Unknown Characteristics of Observational Health Studies
-2m Assignment
-2l Lessons Learnt from OMOP Experiments
-2n Lessons Learnt from OMOP Experiments
-2m P-value Calibration
+   *  Probability
+     * Assignment
+7. Statistical Inference 
+    * Confidence Intervals
+    * Significance tests
+8. Status of Current Observational Health Studies
+  * Introduction
+    * Status of Current Observational Health Studies
+9. Statistical Terms Explained
+10.  Unknown Characteristics of Observational Health Studies
+  * Unknown Characteristics of Observational Health Studies
+    * Assignment
+11. Lessons Learnt from OMOP Experiments
+12. P-value Calibration
 
 ##Week 5:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
@@ -122,7 +123,7 @@ Statistical Inference - Confidence Intervals
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-1.  Week 3 Statistics & Probability II
+1.  Statistics & Probability II
      * Statistics & Probability II
          * Conditional Probability
          * Bayes' Formula & Assignment
@@ -146,18 +147,19 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-1. Week 4 Exploratory Data Analysis and Visualization 
-        * Graphs Are Comparisons
-        * Use Data To Answer Questions
-        * A Case Example
-        * Decision Making Process of Data Visualization 1
-        * Decision Making Process of Data Visualization 2 & Assignment
-        * Decision Making Process Main Worked Example & Assignment
-        * Why Visualize Data Worked Example 1
-        * Why Visualize Data Worked Example 2 & Assignment 1 & 2
-        * Dashboards
-        * Dashboards Worked Example 1
-        * Dashboards Worked Example 2
+1. Exploratory Data Analysis and Visualization 
+  * Exploratory Data
+    * Graphs Are Comparisons
+    * Use Data To Answer Questions
+    * A Case Example
+    * Decision Making Process of Data Visualization 1
+    * Decision Making Process of Data Visualization 2 & Assignment
+    * Decision Making Process Main Worked Example & Assignment
+    * Why Visualize Data Worked Example 1
+    * Why Visualize Data Worked Example 2 & Assignment 1 & 2
+    * Dashboards
+    * Dashboards Worked Example 1
+    * Dashboards Worked Example 2
 
 ##Week 7:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
@@ -165,18 +167,19 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-1. Week 4 Introduction to Bayesian Modeling
-        * Probability Calibration
-        * Probability As Measurement of Uncertainty
-        * Bayesian Inference & Assignment
-        * How To Use Prior Information & Assignment
-        * Bayesian Modeling in Practice
-        * Business Applications in Bayesian Statistics Introduction
-        * Data Collection and Model Building 1
-        * Data Collection and Model Building 2
-        * Model Building Review & Assignment
-        * Model Insights 1
-        * Model Insights 1 & Assignment
-        * Example Modeling Museum Membership Renewal
-        * Example Modeling User Behavior on a Deals Website
+1. Bayesian Modeling
+    * Introduction to Bayesian Modeling
+       * Probability Calibration
+       * Probability As Measurement of Uncertainty
+       * Bayesian Inference & Assignment
+       * How To Use Prior Information & Assignment
+       * Bayesian Modeling in Practice
+       * Business Applications in Bayesian Statistics Introduction
+       * Data Collection and Model Building 1
+       * Data Collection and Model Building 2
+       * Model Building Review & Assignment
+       * Model Insights 1
+       * Model Insights 1 & Assignment
+       * Example Modeling Museum Membership Renewal
+       * Example Modeling User Behavior on a Deals Website
 
