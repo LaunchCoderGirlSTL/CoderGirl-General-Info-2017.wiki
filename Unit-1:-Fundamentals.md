@@ -146,19 +146,19 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-1.  Week 4 Exploratory Data Analysis and Visualization 
-     *Exploratory Data Analysis and Visualization
-        * Graphs Are Comparisons
-        * Use Data To Answer Questions
-        * A Case Example
-        * Decision Making Process of Data Visualization 1
-        * Decision Making Process of Data Visualization 2 & Assignment
-        * Decision Making Process Main Worked Example & Assignment
-        * Why Visualize Data Worked Example 1
-        * Why Visualize Data Worked Example 2 & Assignment 1 & 2
-        * Dashboards
-        * Dashboards Worked Example 1
-        * Dashboards Worked Example 2
+1. Week 4 Exploratory Data Analysis and Visualization 
+    *Exploratory Data Analysis and Visualization
+       * Graphs Are Comparisons
+       * Use Data To Answer Questions
+       * A Case Example
+       * Decision Making Process of Data Visualization 1
+       * Decision Making Process of Data Visualization 2 & Assignment
+       * Decision Making Process Main Worked Example & Assignment
+       * Why Visualize Data Worked Example 1
+       * Why Visualize Data Worked Example 2 & Assignment 1 & 2
+       * Dashboards
+       * Dashboards Worked Example 1
+       * Dashboards Worked Example 2
 
 ##Week 7:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
@@ -166,19 +166,19 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
 https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
 
-1.  Week 4 Introduction to Bayesian Modeling
-     *Introduction to Bayesian Modeling
-        * Probability Calibration
-        * Probability As Measurement of Uncertainty
-        * Bayesian Inference & Assignment
-        * How To Use Prior Information & Assignment
-        * Bayesian Modeling in Practice
-        * Business Applications in Bayesian Statistics Introduction
-        * Data Collection and Model Building 1
-        * Data Collection and Model Building 2
-        * Model Building Review & Assignment
-        * Model Insights 1
-        * Model Insights 1 & Assignment
-        * Example Modeling Museum Membership Renewal
-        * Example Modeling User Behavior on a Deals Website
+1. Week 4 Introduction to Bayesian Modeling
+    *Introduction to Bayesian Modeling
+       * Probability Calibration
+       * Probability As Measurement of Uncertainty
+       * Bayesian Inference & Assignment
+       * How To Use Prior Information & Assignment
+       * Bayesian Modeling in Practice
+       * Business Applications in Bayesian Statistics Introduction
+       * Data Collection and Model Building 1
+       * Data Collection and Model Building 2
+       * Model Building Review & Assignment
+       * Model Insights 1
+       * Model Insights 1 & Assignment
+       * Example Modeling Museum Membership Renewal
+       * Example Modeling User Behavior on a Deals Website
 
