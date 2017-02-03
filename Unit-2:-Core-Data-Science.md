@@ -24,7 +24,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info
         * Packages
         * Lab: Packages
 
-##Week 9:
+##Week 9 :
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -78,18 +78,17 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Continuous Probability Distributions
         * Cumulative Distribution Functions
         * Central Limit Theorem
-     *Introduction to Statistics
-        * Descriptive Statistics
-        * Summary Stats
-        * Viewing Summary Stats
-        * Z-Scores
-        * Correlation
-        * Viewing Correlation
-        * Simpson’s Paradox
-     *Lab
+    *Introduction to Statistics
+       * Descriptive Statistics
+       * Summary Stats
+       * Viewing Summary Stats
+       * Z-Scores
+       * Correlation
+       * Viewing Correlation
+       * Simpson’s Paradox
+    *Lab
 
-
-##Week 11:
+##Week 11 :
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
