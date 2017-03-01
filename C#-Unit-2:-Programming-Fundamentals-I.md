@@ -113,12 +113,14 @@ static void Main(string[] args)
 
 Console.ReadLine();
 }
-    private static string myNewMethod()  ←note camel case naming convention
+
+private static string myNewMethod()  ←note camel case naming convention
 {
     // do work here
     return “the text returned”;
 }
-    private static string myNewMethod(string name)  ←note same name
+
+private static string myNewMethod(string name)  ←note same name
 {
     // do work here
     return String.Format(“the name is {0}”, name);
