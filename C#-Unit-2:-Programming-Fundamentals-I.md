@@ -48,6 +48,11 @@ File/New Project – C#, Console Application
      for (int i = 0; i < 10; i++)
      {
          Console.WriteLine(i.ToString());
+
+         if ( i == 2 )
+         {
+              Console.Write(" at value 2");
+         }
      }
      Console.ReadLine();
 ```
