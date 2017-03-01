@@ -16,7 +16,7 @@ Classes are integral to the .NET Framework, particularly the .NET Framework Clas
 * Can pass that object around. ```determineMarketValue(Car car);```
 * Classes can have their own methods. Those methods can reference other properties in the class with the keyword “this”
 
-## **Week 15**: 04/26/2017 – More About Clsses and Methods
+## **Week 15**: 04/26/2017 – More About Classes and Methods
 ####More About Classes and Methods
 This lesson digs into more details about classes—what exactly happens when you create a new instance of a class? What is a reference to an instance of a class? How does passing the reference to a method affect a class? We also review overloaded methods, static versus instance methods, and constructors.
 
