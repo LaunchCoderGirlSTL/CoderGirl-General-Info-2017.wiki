@@ -20,7 +20,22 @@ In this lesson, we discuss how to create a properly formed C# statement. We disc
 * addition, subtraction, multiplication, division
 * greater than, less than
 * bitwise OR, bitwise AND
+* grouping with parenthesis
 
+```csharp
+int x = 1 / 5;
+int x = ( a + b ) * ( c + d );
+// inline conditional operator
+string answer = ( x == 2 ) ? "car" : "boat";
+
+if ( x > 2 ) && ( z > 3)
+{
+}
+
+if ( x > 2 ) || ( z > 3)
+{
+}
+```
 ## **Week 8**: 03/08/2017 – for Iteration Statement
 
 ####For Iterations
