@@ -47,11 +47,11 @@ File/New Project – C#, Console Application
 ```csharp
      for (int i = 0; i < 10; i++)
      {
-         Console.WriteLine(i.ToString());
+         Console.WriteLine(i);
 
          if ( i == 2 )
          {
-              Console.Write(" at value 2");
+              Console.WriteLine("That was value 2");
          }
      }
      Console.ReadLine();
