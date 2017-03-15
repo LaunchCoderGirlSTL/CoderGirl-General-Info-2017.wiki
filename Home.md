@@ -2,7 +2,7 @@
 
 This is the place to get all the information you need about the Winter 2017 Cohort. We are very excited to have you as a member of the first CoderGirl Cohort there ever was! 
 
-##Class Meeting Times and Details##
+##Class Meeting Times and Details
 
 CoderGirl will meet every Wednesday starting January 18, 2017 at 6 p.m. Class meetings take place at the LaunchCode Mentor Center at 4811 Delmar Blvd St. Louis, MO 63108. The Winter 2017 Learning Cohort will run through June 28, 2017, and the project track will start on July 12, 2017.
 
