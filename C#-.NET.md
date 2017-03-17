@@ -1,4 +1,4 @@
-#Welcome to the C#/.NET Learning Track at CoderGirl!
+# Welcome to the C#/.NET Learning Track at CoderGirl!
 
 In this course you will be learning about the C# programming language and the Microsoft .NET Framework.
 
