@@ -1,4 +1,4 @@
-##Week 16:
+## Week 16:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -19,7 +19,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
     * Data Features
 
 
-##Week 17:
+## Week 17:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -42,7 +42,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
 
 
 
-##Week 18:
+## Week 18:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -67,7 +67,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
     * Lab
 
 
-##Week 19:
+## Week 19:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
