@@ -1,4 +1,4 @@
-##Week 20:
+## Week 20:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -12,7 +12,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
     * Power Tuning
 
 
-##Week 21:
+## Week 21:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -22,7 +22,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT210x+6T2016/info
   1. FINAL QUIZ & PROJECT
 
 
-##Week 22:
+## Week 22:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -40,7 +40,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.2x+6T2016/info
     * Nested Cross Validation
 
 
-##Week 23:
+## Week 23:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -55,7 +55,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.2x+6T2016/info
 Modules 4,5,6
 
 
-##Week 24:
+## Week 24:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
