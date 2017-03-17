@@ -24,7 +24,7 @@ SQL (Structured Query Language) is the most widely used tool for working with da
 ### [[User Experience (UX)]]
 UX is the process of designing (digital or physical) products that are easy to use and delightful to interact with. It’s about enhancing the experience that people have while interacting with your product, and making sure they find value in what you’re providing.  UX is a hot field right now as an enhancing capability to Computer Science, application within Customer Experience (CX) strategies, or a profession of its own. This track includes skills needed for UX research and design, assessing user needs, and concept to prototype methods.  If you have a passion for design, psychology and experimentation, this is a great career path to pursue.
 
-###[[Data Science]]###
+### [[Data Science]]
 Data Science can be applied to discovering customer insights, informing digital marketing, scientific fields of research and application of predicting outcomes or optimizing processes. This course will give you a comprehensive overview of data science methods and tools. You will learn how to explore, organize, model, and 
 visualize data. Languages of study include SQL, R, and Python. If you are interested in a rewarding, lucrative, high-demand career then this is a great track for you. Data science incorporates aspects of computer science, mathematics, and statistics.
 
