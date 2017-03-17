@@ -1,4 +1,4 @@
-##Week 1
+## Week 1
 
 * **Lecture: Intro to DS, MS Course, Expectations**
  
@@ -31,7 +31,7 @@
 
 
 
-##Week 2
+## Week 2
 * **Lecture**: Review concepts, answer questions, work problem(s) together
 * **Assignment**:
 Querying with Transact SQL DAT201x (Microsoft)
@@ -51,7 +51,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
         * Filtering and Using Predicates
      * Complete Lab & Review for Querying Tables with Select
 
-##Week 3
+## Week 3
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Querying with Transact SQL DAT201x (Microsoft)
@@ -78,7 +78,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT201x+6T2016/info
          * Filtering Groups
 
 
-##Week 4:
+## Week 4:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
@@ -117,7 +117,7 @@ Week 2 Statistics & Probability I
 11. Lessons Learnt from OMOP Experiments
 12. P-value Calibration
 
-##Week 5:
+## Week 5:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
@@ -141,7 +141,7 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
          * Concluding Remarks
 
 
-##Week 6:
+## Week 6:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
@@ -161,7 +161,7 @@ https://courses.edx.org/courses/course-v1:ColumbiaX+DS101X+1T2016/info
     * Dashboards Worked Example 1
     * Dashboards Worked Example 2
 
-##Week 7:
+## Week 7:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
 Statistical Thinking for Data Science and Analytics DS101x (Columbia)
