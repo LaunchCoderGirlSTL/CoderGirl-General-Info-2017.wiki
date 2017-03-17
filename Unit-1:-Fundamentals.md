@@ -31,7 +31,7 @@
 
 
 
-## Week 2
+##Week 2
 * **Lecture**: Review concepts, answer questions, work problem(s) together
 * **Assignment**:
 Querying with Transact SQL DAT201x (Microsoft)
