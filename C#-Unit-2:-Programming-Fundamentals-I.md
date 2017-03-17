@@ -1,6 +1,6 @@
 ## **Week 6**: 02/22/2017 – The if Decision Statement
 
-####Branching with the if Decision Statement and the Conditional Operator
+#### Branching with the if Decision Statement and the Conditional Operator
 
 Branching allows us to add logic to our applications. This lesson introduces the ‘if Decision’ statement (in its various forms), along with the conditional operator. We also discuss how to refactor our code to make it more compact and less likely to produce errors, by eliminating duplicate code.
 ```csharp
@@ -15,7 +15,7 @@ Branching allows us to add logic to our applications. This lesson introduces the
 
 ## **Week 7**: 03/01/2017 – Operators, Expressions and Statements
 
-####Operators, Expressions, and Statements Duration
+#### Operators, Expressions, and Statements Duration
 In this lesson, we discuss how to create a properly formed C# statement. We discuss how statements are made up of expressions and how expressions are made up of operators (think: verbs) and operands (think: nouns). Finally, we talk about compilation errors that occur when the syntax rules of C# are ignored.
 * addition, subtraction, multiplication, division
 * greater than, less than
@@ -38,7 +38,7 @@ In this lesson, we discuss how to create a properly formed C# statement. We disc
 ```
 ## **Week 8**: 03/08/2017 – for Iteration Statement
 
-####For Iterations
+#### For Iterations
 
 Iterations allow our applications to loop through a block of code until a condition is satisfied. We cover several different types of iteration statements throughout this series, how to utilize "code snippets" to help remind you of the syntax for this complex statement, and debugging in action.
 
@@ -69,7 +69,7 @@ File/New Project – C#, Console Application
 
 ## **Week 9**: 03/15/2017 – Understanding Arrays
 
-####Creating Arrays of Values
+#### Creating Arrays of Values
 
 In this lesson, we talk about arrays, which are multi-part variables—a "bucket" containing other "buckets," if you will. We demonstrate how to declare and utilize arrays, and we demonstrate a couple of powerful built-in methods that give arrays added features.
 
@@ -92,7 +92,7 @@ numbers.Length;
 
 ## **Week 10**: 03/22/2017 – Defining and Calling Methods
 
-####Creating and Calling Simple Overloaded Helper Methods
+#### Creating and Calling Simple Overloaded Helper Methods
 
 Now, we begin wading into the topic of methods by creating a helper method to break out code we may need to use in multiple places within our code. We create and call our methods to retrieve a value, create and use input parameters, learn about string formatting, and create overloaded versions of our method.
 * A method is a block of code that is given a name so that you can call that name from somewhere else
@@ -128,7 +128,7 @@ private static string myNewMethod(string name)  ←note same name
 ```
 ## **Week 11**: 03/29/2017 – While Iteration Statement
 
-####While Iterations and Reading Data from a Text File
+#### While Iterations and Reading Data from a Text File
 
 Learn a new type of iteration statement (while) and how to utilize the StreamReader class to stream data from a file to the Console window. Additionally, we learn how to add new files to our project, how to set properties of our file using the Properties window, and how to add a using statement as a means of resolving a class name referenced in our code to the namespace in which it is defined. 
 * Add new item to the project (text file called “MyDataFile.txt”)
@@ -152,7 +152,7 @@ while ((line = file.ReadLine()) != null)
 
 ## **Week 12**: 04/05/2017 – Working with Strings
 
-####Working with Strings
+#### Working with Strings
 Since oftentimes in our applications we'll want to work with string data, this lesson approaches a number of different string manipulations. We look at built-in String methods to manipulate the content inside of a literal string and at the StringBuilder class for concatenating many strings together in a memory and resource-friendly manner.
 * We have already been working with strings ```csharp(Console.WriteLine())```
 * Look at using special characters in strings (character escape sequences begin with “\”)
@@ -184,7 +184,7 @@ myBigString.Append("end");
 ```
 ## **Week 13**: 04/12/2017 – Working with Dates and Times
 
-####Working with DateTime
+#### Working with DateTime
 
 Like strings, dates and times are represented using special types and so deserve some attention. In this lesson, we learn how to work with Date and Time data, how to create new instances of DateTime, how to add time, and how to format the data for display. We also discuss the ```TimeSpan``` class.
 
