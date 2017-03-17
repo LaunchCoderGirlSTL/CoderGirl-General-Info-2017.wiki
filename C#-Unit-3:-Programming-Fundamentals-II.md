@@ -1,6 +1,6 @@
 ## **Week 14**: 04/19/2017 – Understanding Classes
 
-####Understanding and Creating Classes
+#### Understanding and Creating Classes
 
 Classes are integral to the .NET Framework, particularly the .NET Framework Class Library. Learn how classes are defined and new instances are created, how to define Properties, and how to both set values and get values for a given instance of the class.  
 
@@ -17,7 +17,7 @@ Classes are integral to the .NET Framework, particularly the .NET Framework Clas
 * Classes can have their own methods. Those methods can reference other properties in the class with the keyword “this”
 
 ## **Week 15**: 04/26/2017 – More About Classes and Methods
-####More About Classes and Methods
+#### More About Classes and Methods
 This lesson digs into more details about classes—what exactly happens when you create a new instance of a class? What is a reference to an instance of a class? How does passing the reference to a method affect a class? We also review overloaded methods, static versus instance methods, and constructors.
 
 * Instantiating the class creates a place in memory for that object
@@ -31,13 +31,13 @@ This lesson digs into more details about classes—what exactly happens when you
 * Individual methods in a class can be identified as static.
 
 ## **Week 16**: 05/03/2017 – Understanding Scope and Accessibility Modifiers
-####Understanding Scope and Utilizing Accessibility Modifiers
+#### Understanding Scope and Utilizing Accessibility Modifiers
 Explore the scope of variables within code blocks and how accessibility modifiers, such as Public, Private, and Protected, are used by the .NET Framework Class Library to expose or hide implementation of their given services to consumers of that given class. This is sometimes referred to as "encapsulation."
 
 
 ## **Week 17**: 05/10/2017 – Understanding Namespaces and Working with the .NET Class Library
 
-####Working with Classes and Inheritances in the .NET Framework Class Library
+#### Working with Classes and Inheritances in the .NET Framework Class Library
 
 This lesson continues to teach concepts about classes (specifically, in this case, inheritance) by showing you how to utilize inheritance in your own custom classes. Learn about overriding virtual functionality, abstract base classes, and sealed classes.  
 ```csharp
@@ -70,18 +70,18 @@ public abstract string FormatMe();
 
 
 ## **Week 18**: 05/17/2017 – Creating and Adding References to Assemblies
-####Understanding Namespaces and Adding References to Assemblies
+#### Understanding Namespaces and Adding References to Assemblies
 In this lesson, we explain how Namespaces allow us to disambiguate classes that may share the same name. And we explain how the .NET Framework Class Library is so large that including all its classes in every application you write is a waste of system resources.
 
 
 
-####But Wait, There’s Free Stuff Too
+#### But Wait, There’s Free Stuff Too
 We will take a look at Nuget and browse through code that’s already been written for you! Faster to the finish line.
 
 
 ## **Week 19**: 05/24/2017 – Working with Collections
 
-####Working with Collections
+#### Working with Collections
 Collections are a more powerful form of arrays. In this lesson, we demonstrate an "old style" collection (pointing out its limitations), along with several of the newer, strongly typed generic collections (List<T> and Dictionary<T1, T2>) utilizing the generics syntax.
 
 ```csharp
