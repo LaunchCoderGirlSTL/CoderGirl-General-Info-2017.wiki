@@ -136,9 +136,6 @@ Learn a new type of iteration statement (while) and how to utilize the StreamRea
 
 ```csharp
 string fileName = "MyDataFile.txt";
-
-// Example #1
-// Read a text file one line at a time
 string line;
 
 StreamReader file = null;
