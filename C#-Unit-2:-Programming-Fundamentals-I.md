@@ -135,13 +135,18 @@ Learn a new type of iteration statement (while) and how to utilize the StreamRea
 * Put some text into the file
 
 ```csharp
-StreamReader myReader = new StreamReader(“sample.txt”);
-string line = “”;
-while (line != null)
+string fileName = @"C:\Temp\MyDataFile.txt";
+
+// Example #1
+// Read a text file one line at a time
+string line;
+
+StreamReader file = null;
+file = new StreamReader(fileName);
+
+while ((line = file.ReadLine()) != null)
 {
-	line = myReader.ReadLine();
-	if (line != null)
-		Console.WriteLine(line);
+    Console.WriteLine(line);
 }
 ```
 * Resolve the errors
