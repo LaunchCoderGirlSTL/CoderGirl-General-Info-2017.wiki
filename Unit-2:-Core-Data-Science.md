@@ -1,4 +1,4 @@
-##Week 8:
+## Week 8:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -25,7 +25,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info
         * Lab: Packages
 
 
-##Week 9 :
+## Week 9:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -54,7 +54,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT208x+6T2016/info
         * Lab
 
 
-##Week 10:
+## Week 10:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 **Assignment**:
@@ -92,7 +92,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
        *Lab
 
 
-##Week 11 :
+## Week 11:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -115,7 +115,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Lab
 
 
-##Week 12:
+## Week 12:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -140,7 +140,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Lab
 
 
-##Week 13:
+## Week 13:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -168,7 +168,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Lab
 
 
-##Week 14:
+## Week 14:
 
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
@@ -193,7 +193,7 @@ https://courses.edx.org/courses/course-v1:Microsoft+DAT203.1x+6T2016/info
         * Lab
     * Final Exam
 
-##Week 15:
+## Week 15:
 * **Lecture: Review concepts, answer questions, work problem(s) together**
 * **Assignment**:
  1. REVIEW WEEK
