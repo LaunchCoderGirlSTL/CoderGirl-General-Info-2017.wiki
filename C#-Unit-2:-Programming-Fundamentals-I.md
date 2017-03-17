@@ -131,11 +131,11 @@ private static string myNewMethod(string name)  ←note same name
 ####While Iterations and Reading Data from a Text File
 
 Learn a new type of iteration statement (while) and how to utilize the StreamReader class to stream data from a file to the Console window. Additionally, we learn how to add new files to our project, how to set properties of our file using the Properties window, and how to add a using statement as a means of resolving a class name referenced in our code to the namespace in which it is defined. 
-* Add new item to the project (text file called “sample.txt”)
+* Add new item to the project (text file called “MyDataFile.txt”)
 * Put some text into the file
 
 ```csharp
-string fileName = @"C:\Temp\MyDataFile.txt";
+string fileName = "MyDataFile.txt";
 
 // Example #1
 // Read a text file one line at a time
