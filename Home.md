@@ -1,15 +1,15 @@
-#Welcome to the CoderGirl-General-Info-2017 wiki!
+# Welcome to the CoderGirl-General-Info-2017 wiki!
 
 This is the place to get all the information you need about the Winter 2017 Cohort. We are very excited to have you as a member of the first CoderGirl Cohort there ever was! 
 
-##Class Meeting Times and Details
+## Class Meeting Times and Details
 
 CoderGirl will meet every Wednesday starting January 18, 2017 at 6 p.m. Class meetings take place at the LaunchCode Mentor Center at 4811 Delmar Blvd St. Louis, MO 63108. The Winter 2017 Learning Cohort will run through June 28, 2017, and the project track will start on July 12, 2017.
 
 ##CoderGirl Learning Tracks##
 Although you have been selected to participate in a specific learning track, we want to make the information available to you in case you were curious about what your fellow CoderGirls were doing. Here's a brief introduction to the CoderGirl Learning Tracks and links to the resource pages for them.
 
-###[[Web Development]]###
+### [[Web Development]]###
 This course teaches you the basics of web development using HTML, CSS, and JavaScript, how to build responsive websites for mobile through desktop, and prepares you to learn additional web frameworks like Angular, Ember, or React. Web Development is perfect for someone who is interested in how websites work and wants to create professional, clean, and rich experiences for web users.
 
 ###[[Java]]###
